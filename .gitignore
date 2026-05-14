@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Next.js build output
+.next/
+
+# Generated local data
+data/
+jobs/jobs-data.json
+output/
+
+# Local TypeScript cache
+tsconfig.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# macOS
+.DS_Store

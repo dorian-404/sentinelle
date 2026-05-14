@@ -1,0 +1,41 @@
+:root {
+  /* Palette volontairement sobre pour garder la lecture des offres prioritaire. */
+  --bg: #f3f6f4;
+  --panel: #ffffff;
+  --panel-soft: #f7fbfa;
+  --text: #17313a;
+  --muted: #5c7078;
+  --line: #d9e3e6;
+  --brand: #0f6973;
+  --brand-soft: #dbecee;
+  --ok-bg: #e3f3e7;
+  --ok-text: #1d6a35;
+  --new-bg: #e6f0ff;
+  --new-text: #2257a5;
+  --del-bg: #fde8ea;
+  --del-text: #a12738;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--text);
+  /* Fond léger pour donner de la profondeur sans gêner la lisibilité. */
+  background:
+    radial-gradient(circle at top left, #d8ecec 0, transparent 26%),
+    linear-gradient(180deg, #eef6f7 0%, var(--bg) 260px);
+  font-family: "Segoe UI", system-ui, sans-serif;
+}
+
+a {
+  color: inherit;
+}

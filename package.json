@@ -1,0 +1,26 @@
+{
+  "name": "sentinelle-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "scrape:aqt": "node scripts/aqt-scraper.mjs",
+    "scrape:saaspasse": "node scripts/saaspasse-scraper.mjs",
+    "jobs:sync": "python3 backend/jobs_backend.py sync",
+    "jobs:payload": "python3 backend/jobs_backend.py payload"
+  },
+  "dependencies": {
+    "next": "^16.0.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "@types/react": "^19.2.14",
+    "playwright": "^1.59.1",
+    "typescript": "^6.0.2"
+  }
+}
